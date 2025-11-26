@@ -1,0 +1,245 @@
+
+body {
+  margin: 0;
+  font-family: 'Graduate' ;
+  background-color: #f4f4f4;
+  color: #111;
+}
+
+.header {
+  background-color: #166034;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 25px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.logo {
+  font-size: 1.8rem;
+}
+
+.bienvenido {
+  font-size: 1.1rem;
+}
+
+
+.contenedor {
+  display: flex;
+  min-height: 90vh;
+}
+
+.apartado {
+  background-color: white;
+  width: 250px;
+  border-right: 3px solid #333;
+  padding: 20px 0;
+}
+
+.apartado ul {
+  list-style: none;
+  padding: 0;
+}
+
+.apartado li {
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #111;
+  letter-spacing: 1px;
+}
+
+.apartado li.active {
+  border-bottom: 3px solid #166034;
+}
+
+.apartado a {
+  text-decoration: none;
+  color: inherit;
+    transition: 0.5s ease;
+}
+
+.apartado li:hover {
+  color: #166034;
+}
+
+.main {
+  flex: 1;
+  padding: 30px;
+}
+
+
+.balance {
+  background-color: #e9e9e9;
+  padding: 25px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+
+.balance h2 {
+  font-size: 1.8rem;
+  border-bottom: 4px solid #333;
+  margin: 0;
+}
+
+.balance .amount {
+  font-size: 1.8rem;
+}
+
+.transferencia-box {
+  background-color: #e9e9e9;
+  border-radius: 40px;
+  padding: 30px;
+}
+
+.transferencia-box h2 {
+  font-size: 1.8rem;
+  border-bottom: 4px solid #333;
+  margin-bottom: 25px;
+}
+
+.transferencia {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+.gasto {
+  color: #d62828;
+}
+
+.ingreso {
+  color: #2a9d8f;
+}
+
+
+.config {
+  color: gray;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+
+.acciones {
+  display: grid;
+  grid-template-columns: repeat(2, 200px);
+  gap: 40px;
+  margin-top: 40px;
+  justify-content: center;
+
+}
+
+.opcion {
+  background-color: #e9e9e9;
+  padding: 40px;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-align: center;
+  border-radius: 5px;
+  box-shadow: 0 0 2px rgba(0,0,0,0.2);
+}
+
+.opcion:hover {
+  background-color: #dcdcdc;
+  cursor: pointer;
+}
+
+
+
+#nombre{
+
+
+    font-weight: lighter;
+
+
+}
+
+.main p{
+
+    color: grey;
+
+
+}
+
+
+.main .info{
+
+    font-family: 'Graduate';
+    text-align: left;
+    justify-items: center;
+    font-size: xx-large;
+
+}
+
+
+.cuerpo{
+
+  justify-content: center;
+  justify-items: center;
+
+}
+
+.inicio{
+
+  text-align: center;
+  width: 10%;
+  font-weight: bolder;
+  font-family: 'Graduate';
+  height: 30em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: larger;
+  
+  
+}
+
+.inicio #acceso{
+
+
+  border-radius: 2em;
+  border-width: 0ch;
+  font-size: xx-large;
+  font-family: 'Graduate';
+  font-weight: bolder;
+    transition: 0.5s ease;
+    padding: 0.5em;
+
+
+}
+
+.inicio #acceso:hover{
+
+  background-color: #166034;
+  color: white;
+  cursor: pointer;
+
+}
+
+.cerrarsesion a{
+
+  text-decoration: none;
+  color: black;
+  border-radius: 2em;
+  padding: 1em;
+  transition: 0.5s ease;
+
+}
+
+.cerrarsesion a:hover{
+
+background-color: #166034;
+  color: white;
+  cursor: pointer;
+
+
+}
